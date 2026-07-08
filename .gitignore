@@ -1,0 +1,10 @@
+# Ignora as pastas de dependências (muito pesadas)
+**/node_modules/
+/backend/node_modules/
+/frontend/node_modules/
+
+# Ignora os arquivos de configuração do Vite
+/frontend/dist/
+
+# Oculta suas senhas do banco de dados para segurança
+/backend/.env

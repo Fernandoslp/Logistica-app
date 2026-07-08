@@ -1,0 +1,18 @@
+/* Reset total de margens e box-sizing profissional */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9; /* Fundo cinza bem claro corporativo */
+  color: #333333;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+input, textarea, button {
+  font-family: inherit;
+}
